@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeekStore — Loja de Periféricos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="marca-loja">
+                <img src="Imagem/logo.png" alt="Logo da GeekStore" class="logo-img">
+                <span>GeekStore</span>
+            </a>
+
+            <nav class="menu" aria-label="Navegação principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#como-comprar">Como Comprar</a>
+                <a href="admin.html" class="btn-admin">Administrador</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-secao">
+            <div class="container">
+                <div class="banner-moldura">
+                    <img src="Imagem/banner.png" alt="Banner da GeekStore com periféricos gamer" class="banner-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Sobre a Loja</h2>
+                <p class="subtitulo">Conheça nossa proposta, público e organização do catálogo de periféricos.</p>
+
+                <div class="bloco-sobre">
+                    <div class="sobre-rotulo">Proposta e Segmentos</div>
+                    <div class="sobre-texto">Loja focada em periféricos (como teclados mecânicos, mouses, headsets mousepads, microfones e acessórios para setup), substituindo o controle manual em planilhas por uma aplicação web integrada a banco de dados.</div>
+                </div>
+
+                <div class="bloco-sobre">
+                    <div class="sobre-rotulo">Público-alvo</div>
+                    <div class="sobre-texto">
+                        Jogadores, entusiastas de setup, estudantes e profissionais que buscam periféricos novos ou usados com informações claras de preço, marca, condição e estoque.
+                    </div>
+                </div>
+
+                <div class="bloco-sobre">
+                    <div class="sobre-rotulo">Catálogo e vitrine</div>
+                    <div class="sobre-texto">Apresenta a marca, navegação com acesso ao painel administrativo, seções informativas e a listagem de periféricos em cards alimentada pela API.</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="secao secao-alt">
+            <div class="container">
+                <h2 class="titulo-secao">Catálogo</h2>
+                <p class="subtitulo">Periféricos disponíveis carregados diretamente da API</p>
+                <p id="statusCatalogo" class="status-msg">Carregando produtos...</p>
+                <div id="gridProdutos" class="grid-produtos"></div>
+            </div>
+        </section>
+
+        <section id="como-comprar" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Como comprar</h2>
+                <p class="subtitulo">Passo a passo simples para garantir seu periférico</p>
+
+                <div class="painel-passos">
+                    <ol class="lista-passos">
+                        <li>Navegue pelo catálogo e escolha o periférico desejado.</li>
+                        <li>Confira a descrição, marca, condição e quantidade disponível em estoque.</li>
+                        <li>Acesse o painel administrativo para gerenciar ou atualizar registros do estoque.</li>
+                        <li>Finalize o pedido com nossa equipe de atendimento.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <p>geek.store@email.com — Amparo - Sp</p>
+            <p>2026 Todos os Direitos Reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
