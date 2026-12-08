@@ -4,7 +4,7 @@
 
 ## Contextualização
 
-A GeekStore é uma loja especializada na venda de periféricos (como teclados, mouses, headsets, mousepads, microfones e acessórios relacionados). O sistema substitui o controle manual em planilhas por uma aplicação web integrada a um banco de dados relacional, permitindo exibir o catálogo de produtos na página inicial e gerenciar cadastros, consultas, edições e exclusões no painel administrativo.
+A GeekStore é uma loja especializada na venda de periféricos (como teclados, mouses, headsets, mousepads, microfones e acessórios relacionados). O sistema substitui o controle manual em planilhas por uma aplicação web integrada a um banco de dados relacional, permitindo exibir o catálogo de produtos na página inicial e gerenciar cadastros, consultas, edições e exclusões no painel administrativo. O projeto foi realizado durante as aulas do 2° Semestre do SENAI de Desenvolvimento de Sistemas, visando obtenção de nota. 
 
 ## Wireframe
 
