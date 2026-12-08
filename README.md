@@ -54,7 +54,7 @@ INSERT INTO produtos (nome, categoria, descricao, marca, preco, quantidade, imag
 
 ## Tecnologias utilizadas
 
-- **Front-end:** HTML, CSS e JavaScript
-- **Back-end:** Node.js, Express, Cors e MySQL2
-- **Banco de dados:** MySQL / MariaDB (XAMPP e MySQL Workbench 8.0 CE)
-- **Ambiente e testes:** VS Code e Thunder Client
+- **Front-end:** HTML, CSS e JavaScript;
+- **Back-end:** Node.js, Express, Cors e MySQL2;
+- **Banco de dados:** MySQL / MariaDB (XAMPP e MySQL Workbench 8.0 CE);
+- **Ambiente e testes:** VS Code e Thunder Client.
